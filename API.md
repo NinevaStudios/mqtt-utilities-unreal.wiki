@@ -48,4 +48,6 @@ To usubscribe from a topic call `Unsubscribe` function on MQTT Client. It takes 
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Publish_Scr.PNG" width="200">
 
+To publish message to MQTT broker call `Publish` function on MQTT Client. It takes `MqttMessage` structure as a parameter which specifies message content, topic, quality of service and whether message should be retained.
+
 ## Event handlers
