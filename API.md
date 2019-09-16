@@ -30,13 +30,19 @@ To establish connection with MQTT broker call `Connect` function on MQTT Client.
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Disconnect_Scr.PNG" width="200">
 
+To disconnect from MQTT broker call `Disconnect` function on MQTT Client.
+
 ### Subscribe
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Subscribe_Scr.PNG" width="200">
 
+To subscribe to a topic that the client is interested in call `Subscribe` function on MQTT Client. It takes topic name (as string) and quality of service (int value) as parameters.
+
 ### Unsubscribe
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Unsubscribe_Scr.PNG" width="200">
+
+To usubscribe from a topic call `Unsubscribe` function on MQTT Client. It takes topic name (as string) as a parameter.
 
 ### Publish
 
