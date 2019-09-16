@@ -14,3 +14,4 @@ This list can be extended in the future. Also, even if some MQTT brokers are not
 
 ## Using MQTT Client
 
+MQTT Utilities plugin provides function allowing to create MQTT client object that handles all communication between application and MQTT broker. Learn more about available API here.
