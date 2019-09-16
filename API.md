@@ -1,4 +1,4 @@
-# MqttUtilities plugin API description
+# MQTT Utilities plugin API description
 
 * [MQTT Client Interface](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#mqtt-client-interface)
 * [Connect](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#connect)
