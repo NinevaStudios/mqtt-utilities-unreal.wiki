@@ -1,1 +1,1 @@
-MQTT Utilities plugin setup intruction
+# MqttUtilities plugin setup instruction
