@@ -1,4 +1,4 @@
-# Plugin setup
+# MQTT Utilities plugin setup
 
 Follow these steps to use MQTT Utilities plugin in your project.
 
