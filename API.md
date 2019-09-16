@@ -12,23 +12,23 @@
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/CreateInterface_Scr.PNG" width="200">
 
-## Connect
+### Connect
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Connect_Scr.PNG" width="200">
 
-## Disconnect
+### Disconnect
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Disconnect_Scr.PNG" width="200">
 
-## Subscribe
+### Subscribe
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Subscribe_Scr.PNG" width="200">
 
-## Unsubscribe
+### Unsubscribe
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Unsubscribe_Scr.PNG" width="200">
 
-## Publish
+### Publish
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Publish_Scr.PNG" width="200">
 
