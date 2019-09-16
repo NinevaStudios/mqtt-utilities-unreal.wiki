@@ -3,7 +3,7 @@ MQTT is a lightweight messaging protocol. It is based on the principle of publis
 To use MQTT in your Unreal Engine project consider completing the following steps:
 
 * Choose one of [compatible MQTT brokers](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/Getting-started#list-of-compatible-mqtt-brokers) and configure it to fit your project needs
-* Install and enable MQTT Utilities plugin for your Unreal Engine project
+* [Setup](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/Setup) MQTT Utilities plugin for your Unreal Engine project
 * 
 
 ## List of compatible MQTT brokers
