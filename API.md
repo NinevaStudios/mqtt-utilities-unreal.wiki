@@ -2,7 +2,7 @@
 
 
 **MQTT Client Interface**
-* [Creating MQTT Client Interface](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#mqtt-client)
+* [Creating MQTT Client](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#mqtt-client)
 * [Connect](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#connect)
 * [Disconnect](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#disconnect)
 * [Subscribe](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#subscribe)
