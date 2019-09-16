@@ -74,7 +74,17 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 ### Client configuration
 
+`MqttClientConfig` structure stores MQTT client configuration required to establish a connection with a particular MQTT broker.
+
+| Field | Type | Description |
+|-|-|-|
+| HostUrl | FString | Host URL |
+| Port | int | Host port |
+| ClientId | FString | Unique client identifier |
+
 ### Connection data
+
+`MqttConnectionData` structure stores user credentials required to establish a connection with a particular MQTT broker.
 
 | Field | Type | Description |
 |-|-|-|
@@ -82,6 +92,8 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 | Password | FString | User password |
 
 ### Message
+
+`MqttMessage` structure stores data that is published by client to MQTT broker.
 
 | Field | Type | Description |
 |-|-|-|
