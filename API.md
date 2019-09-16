@@ -10,6 +10,11 @@
 * [Publish](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#publish)
 * [Event handlers](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#event-handlers)
 
+**MQTT Data Structures**
+* [Client configuration]()
+* [Connection data]()
+* [Message]()
+
 ## MQTT Client Interface
 
 MQTT Client Interface represents the object that handles all communication with MQTT broker. It provides a set of methods that allow performing basic operations defined in MQTT protocol.
@@ -65,7 +70,7 @@ Events are triggered when:
 
 Those events can be processed by setting corresponding handlers for MQTT Client.
 
-## Data structures
+## MQTT Data structures
 
 ### Client configuration
 
