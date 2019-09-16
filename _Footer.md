@@ -1,1 +1,1 @@
-## [Home](https://github.com/NinevaStudios/AndroidGoodiesUnreal-SampleProject/wiki) | [Marketplace](https://www.unrealengine.com/marketplace/android-native-goodies) | [More assets](https://www.unrealengine.com/marketplace/profile/Nineva+Studios) | [Support](mailto:support@ninevastudios.com) | [About us](https://ninevastudios.com)
+## [Home](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki) | [Our assets](https://www.unrealengine.com/marketplace/profile/Nineva+Studios) | [Support](mailto:support@ninevastudios.com) | [About us](https://ninevastudios.com)
