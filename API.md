@@ -51,3 +51,5 @@ To usubscribe from a topic call `Unsubscribe` function on MQTT Client. It takes 
 To publish message to MQTT broker call `Publish` function on MQTT Client. It takes `MqttMessage` structure as a parameter which specifies message content, topic, quality of service and whether message should be retained.
 
 ### Event handlers
+
+MQTT Client can listen to several events triggered by MQTT broker during their communication. To receive and process certain callback corresponding handler should be set for MQTT Client.
