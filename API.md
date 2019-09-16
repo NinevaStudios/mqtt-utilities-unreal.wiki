@@ -52,7 +52,7 @@ To publish message to MQTT broker call `Publish` function on MQTT Client. It tak
 
 ### Event handlers
 
-MQTT Client can listen to several events triggered by MQTT broker during their communication. Those events can be processed by setting corresponding handlers for MQTT Client.
+MQTT Client can listen to several events triggered by MQTT broker during their communication.
 
 Events are triggered when:
 * Client was connected to the broker
@@ -62,3 +62,5 @@ Events are triggered when:
 * Client message was published
 * Client received message of certain topic he previously subscribed to
 * Error in client-broker communication occurred
+
+Those events can be processed by setting corresponding handlers for MQTT Client.
