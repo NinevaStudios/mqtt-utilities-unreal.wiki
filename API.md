@@ -74,7 +74,7 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 ### Client configuration
 
-`MqttClientConfig` structure stores MQTT client configuration required to establish a connection with a particular MQTT broker.
+`MqttClientConfig` structure stores MQTT client configuration required to identify particular MQTT broker.
 
 | Field | Type | Description |
 |-|-|-|
@@ -84,7 +84,7 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 ### Connection data
 
-`MqttConnectionData` structure stores user credentials required to establish a connection with a particular MQTT broker.
+`MqttConnectionData` structure stores user credentials required to establish a connection with MQTT broker.
 
 | Field | Type | Description |
 |-|-|-|
