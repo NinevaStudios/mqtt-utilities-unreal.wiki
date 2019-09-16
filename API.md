@@ -95,7 +95,7 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 ### Message
 
-`MqttMessage` structure stores data that is published by client to MQTT broker.
+`MqttMessage` structure stores data that client publishes to MQTT broker or receives from it in case corrsponding subscription exists.
 
 | Field | Type | Description |
 |-|-|-|
