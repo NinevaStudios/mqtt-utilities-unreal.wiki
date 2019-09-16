@@ -14,12 +14,22 @@
 
 ## Connect
 
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Connect_Scr.PNG" width="200">
+
 ## Disconnect
+
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Disconnect_Scr.PNG" width="200">
 
 ## Subscribe
 
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Subscribe_Scr.PNG" width="200">
+
 ## Unsubscribe
 
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Unsubscribe_Scr.PNG" width="200">
+
 ## Publish
+
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Publish_Scr.PNG" width="200">
 
 ## Event handlers
