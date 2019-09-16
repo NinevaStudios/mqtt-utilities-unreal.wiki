@@ -64,3 +64,11 @@ Events are triggered when:
 * Error in client-broker communication occurred
 
 Those events can be processed by setting corresponding handlers for MQTT Client.
+
+## Data structures
+
+### Client configuration
+
+### Connection data
+
+### Message
