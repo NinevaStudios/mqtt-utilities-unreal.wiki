@@ -4,7 +4,7 @@ Follow these steps to use MQTT Utilities plugin in your project.
 
 ### 1. Installing the plugin
 
-Run Epic Games Launcher and go to _Unreal Engine -> Marketplace_ section. Type "MQTT Utilities" in a search field and hit Enter. Select MQTT Utilities plugin by Nineva Studios and proceed with buying the product.
+Run Epic Games Launcher and go to _Unreal Engine -> Marketplace_ section. Type "MQTT Utilities" in a search field and hit Enter. Select MQTT Utilities plugin by Nineva Studios and proceed with buying the product. After completing the purchase and downloading the plugin it should be ready to use in any of your projects.
 
 Alternatively, you can add MQTT Utilities plugin to your project manually. To do that, create _Plugins_ folder in your project root directory and copy plugin to it.
 
