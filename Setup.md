@@ -8,7 +8,7 @@ Run Epic Games Launcher and go to _Unreal Engine -> Marketplace_ section. Type "
 
 Alternatively, you can add MQTT Utilities plugin to your project manually. To do that, create _Plugins_ folder in your project root directory and copy plugin to it. Then open your project in Unreal Engine Editor.
 
-### 2. Enabling plugin
+### 2. Enabling the plugin in Unreal Engine project
 
 To start using MQTT Utilities Plugin in your project go to Unreal Engine Editor _Edit -> Plugins -> Code Plugins_ screen and make sure that MQTT Utilities is enabled.
 
