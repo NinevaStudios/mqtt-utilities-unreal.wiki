@@ -10,7 +10,7 @@ Alternatively, you can add MQTT Utilities plugin to your project manually. To do
 
 ### 2. Enabling plugin in your project
 
-To start using MQTT Utilities Plugin in your project go to Unreal Editor _Edit -> Plugins -> Code Plugins_ screen and make sure that MQTT Utilities is enabled.
+To start using MQTT Utilities Plugin in your project go to Unreal Engine Editor _Edit -> Plugins -> Code Plugins_ screen and make sure that MQTT Utilities is enabled.
 
 ![Enable plugin](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/PluginSetup_Scr.png)
 
