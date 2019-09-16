@@ -80,7 +80,7 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 | Field | Type | Description |
 |-|-|-|
-| Message | FString | description |
-| Message | FString | description |
-| Message | FString | description |
-| Message | FString | description |
+| Message | FString | Message content |
+| Topic | FString | Message topic |
+| Retain | bool | Retain flag |
+| Qos | int | Quality of service |
