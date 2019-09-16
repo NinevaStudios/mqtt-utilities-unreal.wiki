@@ -76,6 +76,11 @@ Those events can be processed by setting corresponding handlers for MQTT Client.
 
 ### Connection data
 
+| Field | Type | Description |
+|-|-|-|
+| Login | FString | User login |
+| Password | FString | User password |
+
 ### Message
 
 | Field | Type | Description |
