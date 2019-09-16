@@ -23,7 +23,7 @@ MQTT Client Interface represents the object that handles all communication with 
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/CreateInterface_Scr.PNG" width="200">
 
-To create MQTT client call `CreateMqttClient` function. It takes `MqttClientConfig` structure as a parameter which specifies client settings like host URL, port number, client ID.
+To create MQTT client call `CreateMqttClient` function. It takes [MqttClientConfig](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#client-configuration) structure as a parameter which specifies client settings like host URL, port number, client ID.
 
 ### Connect
 
