@@ -10,7 +10,7 @@
 
 ## MQTT Client Interface
 
-<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/CreateInterface_Scr.PNG" width="300">
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/CreateInterface_Scr.PNG" width="200">
 
 ## Connect
 
