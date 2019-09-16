@@ -12,7 +12,7 @@
 
 **MQTT Data Structures**
 * [Client configuration](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#client-configuration)
-* [Connection data]()
+* [Connection data](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#connection-data)
 * [Message]()
 
 ## MQTT Client Interface
