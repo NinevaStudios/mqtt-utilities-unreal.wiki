@@ -70,6 +70,8 @@ Events are triggered when:
 
 Those events can be processed by setting corresponding handlers for MQTT Client.
 
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Handlers_Scr.PNG" width="400">
+
 ## MQTT Data structures
 
 ### Client configuration
