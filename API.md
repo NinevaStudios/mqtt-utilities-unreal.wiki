@@ -12,6 +12,8 @@
 
 ## MQTT Client Interface
 
+MQTT Client Interface represents the object that handles all communication with MQTT broker. It provides a set of methods that allow performing basic operations defined in MQTT protocol.
+
 ### Creating MQTT Client Interface
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/CreateInterface_Scr.PNG" width="200">
