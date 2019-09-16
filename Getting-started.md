@@ -4,7 +4,7 @@ To use MQTT in your Unreal Engine project consider completing the following step
 
 * Choose one of [compatible MQTT brokers](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/Getting-started#list-of-compatible-mqtt-brokers) and configure it to fit your project needs
 * [Setup](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/Setup) MQTT Utilities plugin for your Unreal Engine project
-* 
+* Implement MQTT-related logic in blueprints/C++
 
 ## List of compatible MQTT brokers
 
