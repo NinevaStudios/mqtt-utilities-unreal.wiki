@@ -29,7 +29,7 @@ To create MQTT client call `CreateMqttClient` function. It takes [MqttClientConf
 
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Connect_Scr.PNG" width="200">
 
-To establish connection with MQTT broker call `Connect` function on MQTT Client. Client connects to broker which was specified by `MqttClientConfig` structure during its creation. The function takes `MqttConnectionData` structure as a parameter which specifies users login and password.
+To establish connection with MQTT broker call `Connect` function on MQTT Client. Client connects to broker which was specified by [MqttClientConfig](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#client-configuration) structure during its creation. The function takes [MqttConnectionData](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#connection-data) structure as a parameter which specifies users login and password.
 
 ### Disconnect
 
