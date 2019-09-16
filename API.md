@@ -11,7 +11,7 @@
 * [Event handlers](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#event-handlers)
 
 **MQTT Data Structures**
-* [Client configuration]()
+* [Client configuration](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API#client-configuration)
 * [Connection data]()
 * [Message]()
 
