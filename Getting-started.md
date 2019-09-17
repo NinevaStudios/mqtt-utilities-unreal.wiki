@@ -18,4 +18,6 @@ MQTT Utilities plugin provides function allowing to create MQTT client object th
 
 Check out demo level in the plugin Contents folder.
 
+<img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Content_Scr.PNG" width="400">
+
 It presents simple application that allows you connecting to MQTT broker and communicate with other clients by publishing messages.
