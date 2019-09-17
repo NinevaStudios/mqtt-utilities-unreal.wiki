@@ -9,3 +9,9 @@
 * Android
 * iOS
 * Mac OS
+
+## List of compatible MQTT brokers
+
+* [CloudMQTT](https://www.cloudmqtt.com/)
+
+This list can be extended in the future. Also, even if some MQTT brokers are not listed here it doesn't necessarily mean that they are incompatible with MQTT Utilities plugin for Unreal Engine unless this is mentioned explicitly.
