@@ -25,3 +25,5 @@ It presents simple application that allows you connecting to MQTT broker and com
 <img src="https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/blob/master/Resources/Demo_Scr.jpg" width="300">
 
 For running this demo simultaneously on multiple devices make sure that each of them has unique ClientID value.
+
+In _Content -> UserInterface_ folder there is AppMenu_BP blueprint that contains all the logic related to MQTT Client, so check this first.
