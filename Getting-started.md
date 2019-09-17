@@ -16,4 +16,6 @@ This list can be extended in the future. Also, even if some MQTT brokers are not
 
 MQTT Utilities plugin provides function allowing to create MQTT client object that handles all communication between application and MQTT broker. Detailed description of all its capabilities can be found in an [API](https://github.com/NinevaStudios/MqttUtilities-UnrealEngine/wiki/API) section.
 
-Check out demo level in plugin Contents folder.
+Check out demo level in the plugin Contents folder.
+
+It presents simple application that allows you connecting to MQTT broker and communicate with other clients by publishing messages.
