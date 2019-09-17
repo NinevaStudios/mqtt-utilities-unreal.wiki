@@ -6,7 +6,7 @@
 
 MQTT Utilities is a plugin for Unreal Engine intended to expose MQTT client functionality to blueprints.
 
-Learn more about [MQTT](http://mqtt.org/) and check out its basic [concepts](https://mosquitto.org/man/mqtt-7.html).
+Learn more about [MQTT](http://mqtt.org/) and its basic [concepts](https://mosquitto.org/man/mqtt-7.html).
 
 Join our [Discord server](https://discord.gg/SuJP9fY) and ask us anything!
 
